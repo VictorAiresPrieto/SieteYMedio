@@ -10,7 +10,6 @@ func _ready() -> void:
 	visible = false  # hidden until the first Enter
 
 func _unhandled_input(event: InputEvent) -> void:
-	
 	if event.is_action_pressed("ui_accept"):
 		if deck.is_empty():
 			deck = range(40)

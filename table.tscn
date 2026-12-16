@@ -1,9 +1,8 @@
 [gd_scene format=3 uid="uid://cs5q15oawadxw"]
 
-[ext_resource type="PackedScene" uid="uid://ci6y874tn2cvc" path="res://cards.tscn" id="1_0rx7m"]
+[ext_resource type="Script" uid="uid://be6fbu2kyswhf" path="res://table.gd" id="1_jd0nb"]
 
 [node name="table" type="Node2D" unique_id=2137891317]
+script = ExtResource("1_jd0nb")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1600559496]
-
-[node name="cards" parent="." unique_id=1175900698 instance=ExtResource("1_0rx7m")]
