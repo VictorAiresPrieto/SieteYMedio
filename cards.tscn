@@ -8,3 +8,5 @@ texture = ExtResource("2_n84ic")
 region_enabled = true
 region_rect = Rect2(0, 0, 123, 190)
 script = ExtResource("3_n84ic")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=890158521]
