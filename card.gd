@@ -3,6 +3,9 @@ extends Sprite2D
 const CARD_SIZE := Vector2(123, 190)
 
 var deck: Array = []
+var next_player := 0
+
+@onready var location := get_parent()
 
 func _ready() -> void:
 	texture = preload("res://spanish_cards.png")
@@ -12,13 +15,28 @@ func _ready() -> void:
 	deck.shuffle()
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed("ui_accept") and len(deck) > 0:
-		card_array_pos()
-		visible = true
-
-func card_array_pos():
+	if event.is_action_pressed("More") and len(deck) > 0:
+		give_card()
+	
+	if event.is_action_pressed("Next"):
+		end_turn()
+	
+func give_card():
 	var card: int = deck.pop_back()
 	var column := card % 10
 	@warning_ignore("integer_division")
 	var row: = card / 10
-	region_rect = Rect2(CARD_SIZE * Vector2(column, row), CARD_SIZE)
+	
+	var s := Sprite2D.new()
+	s.texture = texture
+	s.region_enabled = true
+	s.region_rect = Rect2(CARD_SIZE * Vector2(column, row), CARD_SIZE)
+	s.position = location.player_pos[next_player]
+	s.rotation = location.player_rot[next_player]
+	location.add_child(s)
+	
+func end_turn():
+	if next_player == location.players-1:
+		next_player = 0
+	else:
+		next_player += 1
