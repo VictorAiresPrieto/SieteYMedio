@@ -33,6 +33,7 @@ func give_card():
 	s.region_rect = Rect2(CARD_SIZE * Vector2(column, row), CARD_SIZE)
 	s.position = location.player_pos[next_player]
 	s.rotation = location.player_rot[next_player]
+	s.scale = Vector2(0.9, 0.9)
 	location.add_child(s)
 	
 func end_turn():

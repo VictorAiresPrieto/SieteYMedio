@@ -2,18 +2,21 @@
 
 [ext_resource type="Script" uid="uid://be6fbu2kyswhf" path="res://table.gd" id="1_jd0nb"]
 [ext_resource type="Script" uid="uid://kq0w62k2lej4" path="res://card.gd" id="1_kl0hw"]
-[ext_resource type="Texture2D" uid="uid://cx57iulpb27v4" path="res://spanish_cards.png" id="3_vjl2i"]
+[ext_resource type="Texture2D" uid="uid://dq64yf1paen4y" path="res://card_blanc.png" id="3_vjl2i"]
+[ext_resource type="Texture2D" uid="uid://cx57iulpb27v4" path="res://spanish_cards.png" id="4_67vji"]
 [ext_resource type="Script" uid="uid://cxito8nkxxad2" path="res://players_location.gd" id="5_67vji"]
 
 [node name="table" type="Node2D" unique_id=2137891317]
 script = ExtResource("1_jd0nb")
 
 [node name="players_location" type="Node2D" parent="." unique_id=1203351735]
-scale = Vector2(0.75, 0.75)
+scale = Vector2(0.8, 0.8)
 script = ExtResource("5_67vji")
+texture = ExtResource("3_vjl2i")
 
 [node name="cards" type="Sprite2D" parent="players_location" unique_id=1175900698]
-texture = ExtResource("3_vjl2i")
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("4_67vji")
 region_enabled = true
 region_rect = Rect2(0, 0, 123, 190)
 script = ExtResource("1_kl0hw")
