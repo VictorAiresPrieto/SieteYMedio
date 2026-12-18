@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://be6fbu2kyswhf" path="res://table.gd" id="1_jd0nb"]
 [ext_resource type="PackedScene" uid="uid://ci6y874tn2cvc" path="res://cards.tscn" id="2_v5i0k"]
+[ext_resource type="Script" uid="uid://bieokge57ypp7" path="res://card_disposition.gd" id="3_kl0hw"]
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_kl0hw"]
 scenes/1/scene = ExtResource("2_v5i0k")
@@ -13,6 +14,7 @@ sources/0 = SubResource("TileSetScenesCollectionSource_kl0hw")
 script = ExtResource("1_jd0nb")
 
 [node name="CardDisposition" type="TileMapLayer" parent="." unique_id=1272649217]
+scale = Vector2(0.75, 0.75)
+tile_map_data = PackedByteArray(0, 0, 249, 255, 243, 255, 0, 0, 0, 0, 0, 0, 1, 0)
 tile_set = SubResource("TileSet_okc2r")
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1600559496]
+script = ExtResource("3_kl0hw")
