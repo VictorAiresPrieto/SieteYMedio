@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://dq64yf1paen4y" path="res://card_blanc.png" id="3_vjl2i"]
 [ext_resource type="Texture2D" uid="uid://cx57iulpb27v4" path="res://spanish_cards.png" id="4_67vji"]
 [ext_resource type="Script" uid="uid://cxito8nkxxad2" path="res://players_location.gd" id="5_67vji"]
+[ext_resource type="Script" uid="uid://ch6p65rhbhryw" path="res://cards_left.gd" id="6_jry6c"]
 
 [node name="table" type="Node2D" unique_id=2137891317]
 script = ExtResource("1_jd0nb")
@@ -22,3 +23,19 @@ region_rect = Rect2(0, 0, 123, 190)
 script = ExtResource("1_kl0hw")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=983387540]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1456180082]
+
+[node name="CardsLeft" type="Control" parent="CanvasLayer" unique_id=639639628 node_paths=PackedStringArray("label")]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("6_jry6c")
+label = NodePath("Label")
+
+[node name="Label" type="Label" parent="CanvasLayer/CardsLeft" unique_id=68962708]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Cards Left: 40"

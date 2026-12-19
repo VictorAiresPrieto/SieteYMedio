@@ -15,18 +15,21 @@ func _ready() -> void:
 	deck.shuffle()
 
 func _unhandled_input(event: InputEvent) -> void:
+
 	if event.is_action_pressed("More") and len(deck) > 0:
 		give_card()
-	
+		GlobalController.count_cards()
+
 	if event.is_action_pressed("Next"):
 		end_turn()
-	
+
 func give_card():
+
 	var card: int = deck.pop_back()
 	var column := card % 10
 	@warning_ignore("integer_division")
 	var row: = card / 10
-	
+
 	var s := Sprite2D.new()
 	s.texture = texture
 	s.region_enabled = true
@@ -35,8 +38,9 @@ func give_card():
 	s.rotation = location.player_rot[next_player]
 	s.scale = Vector2(0.9, 0.9)
 	location.add_child(s)
-	
+
 func end_turn():
+
 	if next_player == location.players-1:
 		next_player = 0
 	else:

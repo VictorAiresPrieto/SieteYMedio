@@ -15,6 +15,10 @@ run/main_scene="res://table.tscn"
 config/features=PackedStringArray("4.8", "Mobile")
 boot_splash/bg_color=Color(7.941574e-07, 0.41698286, 0.25478363, 1)
 
+[autoload]
+
+GlobalController="*uid://behcpdjykxev5"
+
 [display]
 
 window/stretch/mode="canvas_items"
