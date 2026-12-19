@@ -21,6 +21,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		GlobalController.count_cards()
 
 	if event.is_action_pressed("Next"):
+		GlobalController.next_player()
 		end_turn()
 
 func give_card():
@@ -45,5 +46,3 @@ func end_turn():
 		next_player = 0
 	else:
 		next_player += 1
-
-	
