@@ -29,7 +29,6 @@ func give_card():
 	var column := card % 10
 	@warning_ignore("integer_division")
 	var row: = card / 10
-
 	var s := Sprite2D.new()
 	s.texture = texture
 	s.region_enabled = true
@@ -38,6 +37,7 @@ func give_card():
 	s.rotation = location.player_rot[next_player]
 	s.scale = Vector2(0.9, 0.9)
 	location.add_child(s)
+	GlobalController.read_card(row, column)
 
 func end_turn():
 
@@ -45,3 +45,5 @@ func end_turn():
 		next_player = 0
 	else:
 		next_player += 1
+
+	
