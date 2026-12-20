@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cx57iulpb27v4"
-path="res://.godot/imported/spanish_cards.png-9532c9c92e900d219ce1041fbe836826.ctex"
+path="res://.godot/imported/spanish_cards.png-b850f4a7420f9d0a45aab89e89006bcf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/spanish_cards.png"
-dest_files=["res://.godot/imported/spanish_cards.png-9532c9c92e900d219ce1041fbe836826.ctex"]
+source_file="res://spanish_cards.png"
+dest_files=["res://.godot/imported/spanish_cards.png-b850f4a7420f9d0a45aab89e89006bcf.ctex"]
 
 [params]
 

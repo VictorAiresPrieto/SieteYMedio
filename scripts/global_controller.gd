@@ -33,10 +33,6 @@ func read_card(row, column):
 	current_card_updated.emit()
 
 func next_player():
-
-	if current_player < players-1:
-		current_player += 1
-	else:
-		current_player = 0
-
+	current_player += 1
 	current_player_updated.emit()
+	
