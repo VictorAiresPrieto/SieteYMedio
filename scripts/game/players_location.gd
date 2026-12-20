@@ -8,7 +8,8 @@ extends Node2D
 
 var player_pos: Array[Vector2] = []
 var player_rot: Array[float] = []
-	
+
+#when table is loaded the players positions are set and saved
 func _ready() -> void:
 	for i in players:
 		var d := i - (players - 1) / 2.0

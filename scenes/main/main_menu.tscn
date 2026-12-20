@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://w7htfrx0u03l"]
 
-[ext_resource type="Theme" uid="uid://ckg4et63ajdgo" path="res://themes/main_menu_button.tres" id="1_wu84c"]
-[ext_resource type="Script" uid="uid://crmua4foitbuw" path="res://scripts/start.gd" id="2_8ln24"]
-[ext_resource type="PackedScene" uid="uid://cs5q15oawadxw" path="res://scenes/table.tscn" id="3_wu84c"]
-[ext_resource type="Script" uid="uid://c02lpyypvg511" path="res://scripts/exit.gd" id="4_oa1go"]
+[ext_resource type="Theme" uid="uid://ckg4et63ajdgo" path="res://themes/ui/main_menu_button.tres" id="1_wu84c"]
+[ext_resource type="Script" uid="uid://crmua4foitbuw" path="res://scripts/ui/start.gd" id="2_8ln24"]
+[ext_resource type="PackedScene" uid="uid://cs5q15oawadxw" path="res://scenes/game/table.tscn" id="3_wu84c"]
+[ext_resource type="Script" uid="uid://c02lpyypvg511" path="res://scripts/ui/exit.gd" id="4_oa1go"]
 
 [node name="MainMenu" type="Control" unique_id=362545629]
 layout_mode = 3

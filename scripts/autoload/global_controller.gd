@@ -4,14 +4,17 @@ signal cards_left_updated
 signal current_card_updated
 signal current_player_updated
 
-var players = 6
+var players := 6
 var cards_left := 40
 var suit := ""
 var value := 0.0
-var current_player := 0 
+var current_player := 0
+var is_dealing := false
 
 func count_cards():
+
 	cards_left += -1
+
 	cards_left_updated.emit()
 
 func read_card(row, column):

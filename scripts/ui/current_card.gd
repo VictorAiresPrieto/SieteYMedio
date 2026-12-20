@@ -1,6 +1,6 @@
 extends Control
 
-@export var label: Label
+@onready var label := $Label
 
 func _ready() -> void:
 	GlobalController.current_card_updated.connect(_update_text)
