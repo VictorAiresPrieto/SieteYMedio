@@ -3,16 +3,23 @@ extends Control
 @export var label: Label
 
 var players_cards := []
+var player_points := []
 var current_player := 0
 
 func _ready() -> void:
 
 	GlobalController.current_card_updated.connect(cards_x_player)
 	GlobalController.current_card_updated.connect(_update_text)
+	GlobalController.current_card_updated.connect(points_x_player)
 	GlobalController.current_player_updated.connect(next_player)
 
 	for i in range(GlobalController.players):
 		players_cards.append([])
+		player_points.append(0)
+
+func points_x_player():
+	for i in range(GlobalController.players):
+		player_points[i] += GlobalController.value
 
 func next_player():
 	current_player += 1

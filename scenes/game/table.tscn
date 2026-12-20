@@ -9,6 +9,7 @@
 [ext_resource type="Script" uid="uid://cbc55n88bc35g" path="res://scripts/ui/current_card.gd" id="7_5qpul"]
 [ext_resource type="Script" uid="uid://dcnnw7dgaj7x4" path="res://scripts/ui/player_cards.gd" id="8_tom3p"]
 [ext_resource type="Script" uid="uid://bgd4yxu07nxnq" path="res://scripts/ui/back.gd" id="9_2aerv"]
+[ext_resource type="Script" uid="uid://cct3wtjm0ukhi" path="res://scenes/game/player_points.gd" id="10_7fiuv"]
 
 [node name="table" type="Node2D" unique_id=2137891317]
 script = ExtResource("1_e1moh")
@@ -93,3 +94,15 @@ offset_right = 8.0
 offset_bottom = 8.0
 text = "Back"
 script = ExtResource("9_2aerv")
+
+[node name="PlayerPoints" type="Control" parent="CanvasLayer" unique_id=516261151]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("10_7fiuv")
+
+[node name="Label" type="Label" parent="CanvasLayer/PlayerPoints" unique_id=257213249]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
