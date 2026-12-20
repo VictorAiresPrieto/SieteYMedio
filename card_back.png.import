@@ -10,7 +10,7 @@ metadata={
 
 [deps]
 
-source_file="res://assets/textures/card_back.png"
+source_file="res://card_back.png"
 dest_files=["res://.godot/imported/card_back.png-0c38304b68d8509854fe3cd66366fdbb.ctex"]
 
 [params]

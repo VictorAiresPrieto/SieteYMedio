@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://cs5q15oawadxw"]
 
-[ext_resource type="Script" uid="uid://be6fbu2kyswhf" path="res://scripts/table/table.gd" id="1_jd0nb"]
-[ext_resource type="Script" uid="uid://cxito8nkxxad2" path="res://scripts/table/players_location.gd" id="5_67vji"]
-[ext_resource type="Texture2D" uid="uid://dq64yf1paen4y" path="res://assets/textures/card_blanc.png" id="3_vjl2i"]
-[ext_resource type="Script" uid="uid://ch6p65rhbhryw" path="res://scripts/ui/cards_left.gd" id="6_jry6c"]
-[ext_resource type="Script" uid="uid://cbc55n88bc35g" path="res://scripts/ui/current_card.gd" id="7_bhh2s"]
-[ext_resource type="Script" uid="uid://dcnnw7dgaj7x4" path="res://scripts/ui/player_cards.gd" id="8_64sdq"]
+[ext_resource type="Script" uid="uid://be6fbu2kyswhf" path="res://table.gd" id="1_jd0nb"]
+[ext_resource type="Script" uid="uid://kq0w62k2lej4" path="res://card.gd" id="1_kl0hw"]
+[ext_resource type="Texture2D" uid="uid://dq64yf1paen4y" path="res://card_blanc.png" id="3_vjl2i"]
+[ext_resource type="Texture2D" uid="uid://cx57iulpb27v4" path="res://spanish_cards.png" id="4_67vji"]
+[ext_resource type="Script" uid="uid://cxito8nkxxad2" path="res://players_location.gd" id="5_67vji"]
+[ext_resource type="Script" uid="uid://ch6p65rhbhryw" path="res://cards_left.gd" id="6_jry6c"]
+[ext_resource type="Script" uid="uid://cbc55n88bc35g" path="res://current_card.gd" id="7_bhh2s"]
+[ext_resource type="Script" uid="uid://dcnnw7dgaj7x4" path="res://player_cards.gd" id="8_64sdq"]
 
 [node name="table" type="Node2D" unique_id=2137891317]
 script = ExtResource("1_jd0nb")
@@ -14,6 +16,13 @@ script = ExtResource("1_jd0nb")
 scale = Vector2(0.8, 0.8)
 script = ExtResource("5_67vji")
 texture = ExtResource("3_vjl2i")
+
+[node name="cards" type="Sprite2D" parent="players_location" unique_id=1175900698]
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("4_67vji")
+region_enabled = true
+region_rect = Rect2(0, 0, 123, 190)
+script = ExtResource("1_kl0hw")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=983387540]
 
