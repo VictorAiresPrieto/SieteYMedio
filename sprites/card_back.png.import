@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cx57iulpb27v4"
-path="res://.godot/imported/spanish_cards.png-b850f4a7420f9d0a45aab89e89006bcf.ctex"
+uid="uid://cfw6njo8vubqi"
+path="res://.godot/imported/card_back.png-694fc26d3d8c0a3be19cf9042ecab689.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://spanish_cards.png"
-dest_files=["res://.godot/imported/spanish_cards.png-b850f4a7420f9d0a45aab89e89006bcf.ctex"]
+source_file="res://sprites/card_back.png"
+dest_files=["res://.godot/imported/card_back.png-694fc26d3d8c0a3be19cf9042ecab689.ctex"]
 
 [params]
 

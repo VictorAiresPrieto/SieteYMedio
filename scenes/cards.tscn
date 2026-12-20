@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ci6y874tn2cvc"]
+
+[ext_resource type="Texture2D" uid="uid://cx57iulpb27v4" path="res://sprites/spanish_cards.png" id="1_02cqd"]
+[ext_resource type="Script" uid="uid://kq0w62k2lej4" path="res://scripts/card.gd" id="2_02cqd"]
+
+[node name="cards" type="Sprite2D" unique_id=1175900698]
+texture = ExtResource("1_02cqd")
+region_enabled = true
+region_rect = Rect2(0, 0, 123, 190)
+script = ExtResource("2_02cqd")

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cfw6njo8vubqi"
-path="res://.godot/imported/card_back.png-0c38304b68d8509854fe3cd66366fdbb.ctex"
+uid="uid://dq64yf1paen4y"
+path="res://.godot/imported/card_blanc.png-d81da8e8fcd8e42ff4ba449b8e8873ee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://card_back.png"
-dest_files=["res://.godot/imported/card_back.png-0c38304b68d8509854fe3cd66366fdbb.ctex"]
+source_file="res://sprites/card_blanc.png"
+dest_files=["res://.godot/imported/card_blanc.png-d81da8e8fcd8e42ff4ba449b8e8873ee.ctex"]
 
 [params]
 
