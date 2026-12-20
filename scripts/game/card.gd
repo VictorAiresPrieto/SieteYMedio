@@ -7,7 +7,7 @@ var deck: Array = []
 @onready var location := get_parent()
 
 func _ready() -> void:
-	texture = preload("res://sprites/spanish_cards.png")
+	texture = preload("res://sprites/cards/spanish_cards.png")
 	region_enabled = true
 	visible = false  # hidden until the first Enter
 	deck = range(40)
