@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://ch6p65rhbhryw" path="res://scripts/ui/cards_left.gd" id="6_vm5w8"]
 [ext_resource type="Script" uid="uid://cbc55n88bc35g" path="res://scripts/ui/current_card.gd" id="7_5qpul"]
 [ext_resource type="Script" uid="uid://dcnnw7dgaj7x4" path="res://scripts/ui/player_cards.gd" id="8_tom3p"]
+[ext_resource type="Script" uid="uid://e1f2g3h4i5j6k7l8" path="res://scripts/ui/player_points.gd" id="9_abcd12"]
 [ext_resource type="Script" uid="uid://bgd4yxu07nxnq" path="res://scripts/ui/back.gd" id="9_2aerv"]
 
 [node name="table" type="Node2D" unique_id=2137891317]
@@ -37,10 +38,11 @@ offset_bottom = 38.0
 text = "Menu"
 
 [node name="MenuPanel" type="PanelContainer" parent="CanvasLayer" unique_id=-961633963]
+visible = false
 offset_left = 8.0
 offset_top = 42.0
 offset_right = 248.0
-offset_bottom = 182.0
+offset_bottom = 210.0
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/MenuPanel" unique_id=149477148]
 layout_mode = 2
@@ -77,6 +79,16 @@ layout_mode = 0
 offset_right = 133.0
 offset_bottom = 23.0
 text = "Player Cards: List"
+
+[node name="PlayerPoints" type="Control" parent="CanvasLayer/MenuPanel/VBoxContainer" unique_id=1111111111]
+layout_mode = 2
+script = ExtResource("9_abcd12")
+
+[node name="Label" type="Label" parent="CanvasLayer/MenuPanel/VBoxContainer/PlayerPoints" unique_id=2222222222]
+layout_mode = 0
+offset_right = 133.0
+offset_bottom = 23.0
+text = "Player Points: P1: 0, P2: 0, P3: 0, P4: 0, P5: 0, P6: 0"
 
 [node name="Control" type="Control" parent="CanvasLayer" unique_id=2058429499]
 layout_mode = 3

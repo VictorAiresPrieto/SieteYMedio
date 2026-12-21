@@ -1,6 +1,5 @@
 extends Node2D
 
-@export var players := 6
 @export var texture: Texture2D
 @export var spacing := 200   # píxeles entre cartas (123 = sin solape)
 @export var curve := 15    # cuánto bajan las cartas de los extremos
@@ -11,6 +10,7 @@ var player_rot: Array[float] = []
 
 #when table is loaded the players positions are set and saved
 func _ready() -> void:
+	var players := GlobalController.players
 	for i in players:
 		var d := i - (players - 1) / 2.0
 		var s := Sprite2D.new()

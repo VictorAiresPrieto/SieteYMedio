@@ -10,6 +10,10 @@ var suit := ""
 var value := 0.0
 var current_player := 0
 var is_dealing := false
+var game_phase := 0
+var players_standing := []
+var player_points := []
+var bots := 0
 
 func count_cards():
 

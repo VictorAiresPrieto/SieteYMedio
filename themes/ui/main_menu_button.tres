@@ -2,3 +2,5 @@
 
 [resource]
 Button/font_sizes/font_size = 80
+Label/font_sizes/font_size = 80
+OptionButton/font_sizes/font_size = 40

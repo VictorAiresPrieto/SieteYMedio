@@ -3,7 +3,6 @@ extends Control
 @onready var label := $Label
 
 var players_cards := []
-var player_points := []
 var current_player := 0
 
 func _ready() -> void:
@@ -15,11 +14,9 @@ func _ready() -> void:
 
 	for i in range(GlobalController.players):
 		players_cards.append([])
-		player_points.append(0)
 
 func points_x_player():
-	for i in range(GlobalController.players):
-		player_points[i] += GlobalController.value
+	GlobalController.player_points[GlobalController.current_player] += GlobalController.value
 
 func next_player():
 	current_player += 1
