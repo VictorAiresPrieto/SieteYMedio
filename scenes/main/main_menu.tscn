@@ -5,7 +5,6 @@
 [ext_resource type="PackedScene" uid="uid://cs5q15oawadxw" path="res://scenes/game/game.tscn" id="3_wu84c"]
 [ext_resource type="Script" uid="uid://c02lpyypvg511" path="res://scripts/ui/exit.gd" id="4_oa1go"]
 [ext_resource type="Script" uid="uid://b3a45q1vsgije" path="res://scripts/ui/settings_button.gd" id="5_i9j0k1l2m3"]
-[ext_resource type="PackedScene" uid="uid://d1q55gksox067" path="res://scenes/main/settings.tscn" id="5_swlpu"]
 
 [node name="MainMenu" type="Control" unique_id=362545629]
 layout_mode = 3
@@ -37,8 +36,6 @@ text = "Start Game"
 script = ExtResource("2_8ln24")
 table = ExtResource("3_wu84c")
 
-[node name="game" parent="VBoxContainer/Start" unique_id=2137891317 instance=ExtResource("3_wu84c")]
-
 [node name="Continue" type="Button" parent="VBoxContainer" unique_id=80369259]
 layout_mode = 2
 theme = ExtResource("1_wu84c")
@@ -49,9 +46,6 @@ layout_mode = 2
 theme = ExtResource("1_wu84c")
 text = "Settings"
 script = ExtResource("5_i9j0k1l2m3")
-
-[node name="Settings" parent="VBoxContainer/Settings" unique_id=149477148 instance=ExtResource("5_swlpu")]
-layout_mode = 1
 
 [node name="Exit" type="Button" parent="VBoxContainer" unique_id=197804231]
 layout_mode = 2

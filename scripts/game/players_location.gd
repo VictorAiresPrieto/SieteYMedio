@@ -11,7 +11,7 @@ var cards_left_label: Label
 
 #when table is loaded the players positions are set and saved
 func _ready() -> void:
-	var players := GlobalController.players
+	var players: int = GlobalController.players
 	# n-1 players in fan shape
 	var fan_players := players - 1
 	for i in range(fan_players):
