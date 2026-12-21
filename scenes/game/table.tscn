@@ -8,7 +8,7 @@
 [ext_resource type="Script" uid="uid://ch6p65rhbhryw" path="res://scripts/ui/cards_left.gd" id="6_vm5w8"]
 [ext_resource type="Script" uid="uid://cbc55n88bc35g" path="res://scripts/ui/current_card.gd" id="7_5qpul"]
 [ext_resource type="Script" uid="uid://dcnnw7dgaj7x4" path="res://scripts/ui/player_cards.gd" id="8_tom3p"]
-[ext_resource type="Script" uid="uid://e1f2g3h4i5j6k7l8" path="res://scripts/ui/player_points.gd" id="9_abcd12"]
+[ext_resource type="Script" path="res://scripts/ui/player_points.gd" id="9_abcd12"]
 [ext_resource type="Script" uid="uid://bgd4yxu07nxnq" path="res://scripts/ui/back.gd" id="9_2aerv"]
 
 [node name="table" type="Node2D" unique_id=2137891317]

@@ -26,7 +26,12 @@ func deal_first_round():
 	for i in range(GlobalController.players):
 		GlobalController.players_standing.append(false)
 		GlobalController.player_points.append(0)
-
+		
+	# Initialize player names if empty
+	if GlobalController.player_names.size() == 0:
+		for i in range(GlobalController.players):
+			GlobalController.player_names.append("Player " + str(i + 1))
+			
 	for i in range(GlobalController.players):
 		card_node.give_card()
 		GlobalController.count_cards()
