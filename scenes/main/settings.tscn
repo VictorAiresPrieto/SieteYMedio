@@ -30,20 +30,18 @@ theme_override_constants/separation = 20
 [node name="PlayerCount" type="OptionButton" parent="VBoxContainer" unique_id=298954296]
 layout_mode = 2
 theme = ExtResource("1_wu84c")
-selected = 2
-item_count = 6
-popup/item_0/text = "Total: 2"
+selected = 4
+item_count = 5
+popup/item_0/text = "Total: 3"
 popup/item_0/id = 0
-popup/item_1/text = "Total: 3"
+popup/item_1/text = "Total: 4"
 popup/item_1/id = 1
-popup/item_2/text = "Total: 4"
+popup/item_2/text = "Total: 5"
 popup/item_2/id = 2
-popup/item_3/text = "Total: 5"
+popup/item_3/text = "Total: 6"
 popup/item_3/id = 3
-popup/item_4/text = "Total: 6"
+popup/item_4/text = "Total: 7"
 popup/item_4/id = 4
-popup/item_5/text = "Total: 7"
-popup/item_5/id = 5
 
 [node name="BotBarLabel" type="Label" parent="VBoxContainer" unique_id=-812156815]
 layout_mode = 2

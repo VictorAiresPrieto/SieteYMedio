@@ -3,8 +3,10 @@ extends Node
 signal cards_left_updated
 signal current_card_updated
 signal current_player_updated
+signal player_bust_updated
+signal game_winner_updated
 
-var players := 6
+var players := 7
 var cards_left := 40
 var suit := ""
 var value := 0.0
@@ -13,7 +15,14 @@ var is_dealing := false
 var game_phase := 0
 var players_standing := []
 var player_points := []
+var players_bust := []
 var bots := 0
+var winner_players := []
+var player_names := []
+
+func _ready() -> void:
+	for i in range(players):
+		players_bust.append(false)
 
 func count_cards():
 
@@ -47,3 +56,24 @@ func next_player():
 		current_player = 0
 
 	current_player_updated.emit()
+
+func check_bust(player_idx: int) -> void:
+	if player_points[player_idx] > 7.5:
+		players_bust[player_idx] = true
+		player_bust_updated.emit()
+
+func determine_winner() -> void:
+	winner_players.clear()
+	var bank_idx: int = players - 1
+	var bank_bust: bool = players_bust[bank_idx]
+	var bank_points: float = player_points[bank_idx]
+	
+	for i in range(players - 1):  # exclude bank
+		if players_bust[i]:
+			continue
+		if bank_bust:
+			winner_players.append(i)
+		elif player_points[i] > bank_points:
+			winner_players.append(i)
+	
+	game_winner_updated.emit()

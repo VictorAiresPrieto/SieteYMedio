@@ -17,6 +17,7 @@ func _ready() -> void:
 
 func points_x_player():
 	GlobalController.player_points[GlobalController.current_player] += GlobalController.value
+	GlobalController.check_bust(GlobalController.current_player)
 
 func next_player():
 	current_player += 1
