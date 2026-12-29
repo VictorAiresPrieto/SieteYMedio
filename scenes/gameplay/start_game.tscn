@@ -48,11 +48,20 @@ layout_mode = 2
 [node name="Right" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/HBoxContainer" unique_id=163422866]
 layout_mode = 2
 
-[node name="Left" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/HBoxContainer/Right" unique_id=354824371]
-layout_mode = 0
-offset_left = 17.0
-offset_right = 25.0
-offset_bottom = 23.0
+[node name="Label2" type="Label" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/HBoxContainer" unique_id=2003438730]
+layout_mode = 2
 
-[node name="Label2" type="Label" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers" unique_id=2003438730]
+[node name="Left" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/HBoxContainer" unique_id=354824371]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers" unique_id=303243712]
+layout_mode = 2
+
+[node name="Right" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/HBoxContainer2" unique_id=1274759857]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/HBoxContainer2" unique_id=1525024505]
+layout_mode = 2
+
+[node name="Left" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/HBoxContainer2" unique_id=1697254909]
 layout_mode = 2
