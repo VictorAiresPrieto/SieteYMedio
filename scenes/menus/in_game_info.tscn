@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://b2y7cuo6lv1mt"]
+
+[ext_resource type="Script" uid="uid://bxqb3wrgnjiwi" path="res://scripts/in_game_info.gd" id="1_ia4o5"]
+[ext_resource type="Script" uid="uid://dsfsetdlu8anr" path="res://scripts/game_stats_menu.gd" id="2_mdflm"]
+
+[node name="InGameInfo" type="Control" unique_id=1782322313]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_ia4o5")
+
+[node name="ToggleMenu" type="Button" parent="." unique_id=384296369]
+layout_mode = 1
+offset_right = 89.0
+offset_bottom = 40.0
+text = "Game Info"
+
+[node name="InfoMenu" type="PanelContainer" parent="." unique_id=1727600800]
+visible = false
+layout_mode = 0
+offset_right = 104.0
+offset_bottom = 43.0
+
+[node name="MarginContainer" type="MarginContainer" parent="InfoMenu" unique_id=725741122]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="InfoMenu/MarginContainer" unique_id=1811740697]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="InfoMenu/MarginContainer/VBoxContainer" unique_id=207714435]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Game Info"
+
+[node name="GameStatsMenu" type="GridContainer" parent="InfoMenu/MarginContainer/VBoxContainer" unique_id=1847320819]
+layout_mode = 2
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 5
+script = ExtResource("2_mdflm")
+
+[node name="ExitInfoMenu" type="Button" parent="InfoMenu" unique_id=1099538040]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+localize_numeral_system = false
+layout_direction = 1
+mouse_default_cursor_shape = 2
+text = "Exit"
+icon_alignment = 2

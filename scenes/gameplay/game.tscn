@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://e4m5fbareb7j"]
+
+[ext_resource type="Script" uid="uid://bn45si75lqfex" path="res://scripts/game.gd" id="1_lnu2h"]
+[ext_resource type="Texture2D" uid="uid://d2gflsefhveek" path="res://assets/img/cards/card_blanc.png" id="2_lbhrr"]
+[ext_resource type="Texture2D" uid="uid://cd87uhdmvne2r" path="res://assets/img/cards/spanish_cards.png" id="3_nwxa7"]
+[ext_resource type="Script" uid="uid://b6lxrudka4jor" path="res://scripts/card.gd" id="4_nvygq"]
+[ext_resource type="PackedScene" uid="uid://b2y7cuo6lv1mt" path="res://scenes/menus/in_game_info.tscn" id="5_nvygq"]
+
+[node name="Game" type="Node2D" unique_id=902064108]
+script = ExtResource("1_lnu2h")
+texture = ExtResource("2_lbhrr")
+
+[node name="Card" type="Sprite2D" parent="." unique_id=53019417]
+texture = ExtResource("3_nwxa7")
+region_enabled = true
+region_rect = Rect2(0, 0, 1230, 760)
+script = ExtResource("4_nvygq")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1605568456]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=428870880]
+
+[node name="InGameInfo" parent="CanvasLayer" unique_id=1782322313 instance=ExtResource("5_nvygq")]
+
+[node name="DealTimer" type="Timer" parent="." unique_id=836663202]
+wait_time = 0.5
+one_shot = true
