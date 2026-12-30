@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://b3t8fo2jie4uu"]
 
 [ext_resource type="Script" uid="uid://d0ycm5bsuuc65" path="res://scripts/choose_players.gd" id="1_kenp4"]
+[ext_resource type="Script" uid="uid://c7p33qty1hxy1" path="res://scripts/png_container.gd" id="2_imyfo"]
+[ext_resource type="Texture2D" uid="uid://b3053yu16oenw" path="res://assets/img/menu/human.png" id="3_8vd58"]
+[ext_resource type="Texture2D" uid="uid://dfeqmuvrmghmd" path="res://assets/img/menu/bot.png" id="4_lu3oo"]
 
 [node name="StartGame" type="Node2D" unique_id=1319774693]
 
@@ -38,30 +41,58 @@ text = "Game Settings"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ChoosePlayers" type="HBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer" unique_id=1977629060]
+[node name="HSlider" type="HSlider" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer" unique_id=105540895]
+custom_minimum_size = Vector2(700, 0)
 layout_mode = 2
+size_flags_horizontal = 4
+min_value = 2.0
+max_value = 7.0
+value = 2.0
+
+[node name="ChoosePlayers" type="HBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer" unique_id=1977629060]
+custom_minimum_size = Vector2(700, 0)
+custom_maximum_size = Vector2(700, -1)
+layout_mode = 2
+size_flags_horizontal = 20
+size_flags_vertical = 4
+alignment = 1
 script = ExtResource("1_kenp4")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers" unique_id=1393955811]
+[node name="Users" type="HBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers" unique_id=1393955811]
+custom_minimum_size = Vector2(0, 25)
+custom_maximum_size = Vector2(-1, 25)
+layout_mode = 2
+size_flags_horizontal = 18
+size_flags_vertical = 4
+
+[node name="Right" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/Users" unique_id=163422866]
 layout_mode = 2
 
-[node name="Right" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/HBoxContainer" unique_id=163422866]
+[node name="Label" type="Label" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/Users" unique_id=2003438730]
 layout_mode = 2
 
-[node name="Label2" type="Label" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/HBoxContainer" unique_id=2003438730]
+[node name="Left" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/Users" unique_id=354824371]
 layout_mode = 2
 
-[node name="Left" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/HBoxContainer" unique_id=354824371]
+[node name="PngContainer" type="GridContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers" unique_id=1288655367]
+layout_mode = 2
+columns = 7
+script = ExtResource("2_imyfo")
+user_texture = ExtResource("3_8vd58")
+bot_texture = ExtResource("4_lu3oo")
+
+[node name="Bots" type="HBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers" unique_id=303243712]
+custom_minimum_size = Vector2(0, 25)
+custom_maximum_size = Vector2(-1, 25)
+layout_mode = 2
+size_flags_horizontal = 26
+size_flags_vertical = 4
+
+[node name="Right" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/Bots" unique_id=1274759857]
 layout_mode = 2
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers" unique_id=303243712]
+[node name="Label" type="Label" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/Bots" unique_id=1525024505]
 layout_mode = 2
 
-[node name="Right" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/HBoxContainer2" unique_id=1274759857]
-layout_mode = 2
-
-[node name="Label2" type="Label" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/HBoxContainer2" unique_id=1525024505]
-layout_mode = 2
-
-[node name="Left" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/HBoxContainer2" unique_id=1697254909]
+[node name="Left" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/Bots" unique_id=1697254909]
 layout_mode = 2
