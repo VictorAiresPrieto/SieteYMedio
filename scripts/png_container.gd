@@ -13,6 +13,8 @@ func update_pngs(users: int, bots: int):
 		add_icon(user_texture)
 	for j in bots:
 		add_icon(bot_texture)
+	
+	%ChooseNames.name_boxes()
 
 func add_icon(texture: Texture2D):
 	var icon = TextureRect.new()

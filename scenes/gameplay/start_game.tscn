@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://c7p33qty1hxy1" path="res://scripts/png_container.gd" id="2_imyfo"]
 [ext_resource type="Texture2D" uid="uid://b3053yu16oenw" path="res://assets/img/menu/human.png" id="3_8vd58"]
 [ext_resource type="Texture2D" uid="uid://dfeqmuvrmghmd" path="res://assets/img/menu/bot.png" id="4_lu3oo"]
+[ext_resource type="Script" uid="uid://dafwsjq7mdymn" path="res://scenes/gameplay/choose_names.gd" id="6_1ub73"]
 
 [node name="StartGame" type="Node2D" unique_id=1319774693]
 
@@ -35,7 +36,14 @@ grow_vertical = 2
 layout_mode = 2
 size_flags_vertical = 17
 
-[node name="Label" type="Label" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer" unique_id=1742291198]
+[node name="MarginContainer3" type="MarginContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer" unique_id=215708329]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="Label" type="Label" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer3" unique_id=1742291198]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Game Settings"
@@ -50,6 +58,7 @@ theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 
 [node name="ChooseNumberPlayers" type="HSlider" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer" unique_id=105540895]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(700, 0)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -63,7 +72,14 @@ ticks_on_borders = true
 ticks_position = 3
 script = ExtResource("1_lu3oo")
 
-[node name="ChoosePlayers" type="HBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer" unique_id=1977629060]
+[node name="MarginContainer2" type="MarginContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer" unique_id=858713878]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="ChoosePlayers" type="HBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer2" unique_id=1977629060]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(700, 0)
 custom_maximum_size = Vector2(700, -1)
@@ -73,48 +89,60 @@ size_flags_vertical = 4
 alignment = 1
 script = ExtResource("1_kenp4")
 
-[node name="Users" type="HBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers" unique_id=1393955811]
+[node name="Users" type="HBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer2/ChoosePlayers" unique_id=1393955811]
 custom_minimum_size = Vector2(0, 25)
 custom_maximum_size = Vector2(-1, 25)
 layout_mode = 2
 size_flags_horizontal = 18
 size_flags_vertical = 4
 
-[node name="Right" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/Users" unique_id=163422866]
+[node name="Right" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer2/ChoosePlayers/Users" unique_id=163422866]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/Users" unique_id=2003438730]
+[node name="Label" type="Label" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer2/ChoosePlayers/Users" unique_id=2003438730]
 layout_mode = 2
 
-[node name="Left" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/Users" unique_id=354824371]
+[node name="Left" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer2/ChoosePlayers/Users" unique_id=354824371]
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers" unique_id=1419281997]
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer2/ChoosePlayers" unique_id=1419281997]
 layout_mode = 2
 theme_override_constants/margin_left = 20
 theme_override_constants/margin_top = 20
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 
-[node name="PngContainer" type="GridContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/MarginContainer" unique_id=1288655367]
+[node name="PngContainer" type="GridContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer2/ChoosePlayers/MarginContainer" unique_id=1288655367]
 layout_mode = 2
 columns = 7
 script = ExtResource("2_imyfo")
 user_texture = ExtResource("3_8vd58")
 bot_texture = ExtResource("4_lu3oo")
 
-[node name="Bots" type="HBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers" unique_id=303243712]
+[node name="Bots" type="HBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer2/ChoosePlayers" unique_id=303243712]
 custom_minimum_size = Vector2(0, 25)
 custom_maximum_size = Vector2(-1, 25)
 layout_mode = 2
 size_flags_horizontal = 26
 size_flags_vertical = 4
 
-[node name="Right" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/Bots" unique_id=1274759857]
+[node name="Right" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer2/ChoosePlayers/Bots" unique_id=1274759857]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/Bots" unique_id=1525024505]
+[node name="Label" type="Label" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer2/ChoosePlayers/Bots" unique_id=1525024505]
 layout_mode = 2
 
-[node name="Left" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/ChoosePlayers/Bots" unique_id=1697254909]
+[node name="Left" type="Button" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer2/ChoosePlayers/Bots" unique_id=1697254909]
 layout_mode = 2
+
+[node name="MarginContainer4" type="MarginContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer" unique_id=2040176168]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="ChooseNames" type="VBoxContainer" parent="CanvasLayer/StartScreen/MarginContainer/VBoxContainer/MarginContainer4" unique_id=1983680609]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("6_1ub73")

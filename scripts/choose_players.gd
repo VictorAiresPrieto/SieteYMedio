@@ -1,6 +1,8 @@
 extends HBoxContainer
 
+var num_players: int = 2
 var users: int = 1
+var bots: int = 1
 
 func _ready() -> void:
 
@@ -14,9 +16,9 @@ func _ready() -> void:
 
 func update_values(users_update: int):
 	
-	var num_players = %ChooseNumberPlayers.value
+	num_players = %ChooseNumberPlayers.value
 	users = clampi(users + users_update, 1, num_players)
 	$Users/Label.text = str(users)
-	var bots: int = num_players - users
+	bots = num_players - users
 	$Bots/Label.text = str(bots)
 	$MarginContainer/PngContainer.update_pngs(users, bots)
